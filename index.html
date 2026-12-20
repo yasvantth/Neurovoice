@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NEUROVOICE | AI Communication</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+&#x20;   <div class="logo">NEURO<span>VOICE</div>
+
+<div class="status">
+    <span class="dot"></span> SYSTEM ONLINE
+</div>
+
+</header>
+
+<main>
+
+<section class="welcome">
+    <h1>Silent Speech Recognition</h1>
+    <p>AI-powered assistive communication using facial EMG signals.</p>
+</section>
+
+<section class="dashboard">
+
+    <!-- EMG SIGNAL MONITORING -->
+    <div class="card signal-card">
+
+        <h2>EMG Signal Monitoring</h2>
+
+        <canvas id="signalCanvas"></canvas>
+
+        <p id="signalStatus">Waiting for signal...</p>
+
+        <div class="data-source">
+            DATA SOURCE:
+            <strong id="dataSource">WAITING</strong>
+        </div>
+
+    </div>
+
+    <!-- AI RECOGNITION -->
+    <div class="card">
+
+        <h2>AI Recognition</h2>
+
+        <div class="recognition" id="prediction">
+            AI MODEL NOT TRAINED
+        </div>
+
+        <p>Predicted Message</p>
+
+        <div class="confidence">
+            <span>Confidence</span>
+            <strong id="confidence">Awaiting real EMG data</strong>
+        </div>
+
+    </div>
+
+    <!-- COMMUNICATION OUTPUT -->
+    <div class="card output-card">
+
+        <h2>Communication Output</h2>
+
+        <div id="message">
+            Your recognised message will appear here.
+        </div>
+
+        <button id="speakButton" disabled>
+            Speak Message
+        </button>
+
+    </div>
+
+    <!-- EMG SIGNAL FEATURES -->
+    <div class="card">
+
+        <h2>EMG Signal Features</h2>
+
+        <p>
+            RMS:
+            <strong id="rmsValue">--</strong>
+        </p>
+
+        <p>
+            MAV:
+            <strong id="mavValue">--</strong>
+        </p>
+
+        <p>
+            Waveform Length:
+            <strong id="wlValue">--</strong>
+        </p>
+
+        <p>
+            Signal Activity:
+            <strong id="activityValue">Waiting</strong>
+        </p>
+
+    </div>
+
+</section>
+
+<!-- MONITORING CONTROLS -->
+<section class="controls">
+
+    <button id="startButton">
+        Start Monitoring
+    </button>
+
+    <button id="stopButton">
+        Stop Monitoring
+    </button>
+
+</section>
+
+<footer>
+    NEUROVOICE | Assistive Communication Research Prototype
+</footer>
+
+</main>
+
+<script src="script.js">\</script>
+
+</body>
+</html>
